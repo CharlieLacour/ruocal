@@ -2,9 +2,11 @@
 
 Public static site for Ruocal Enterprises, the sole proprietorship of Claude Charles Lacour (Charlie Lacour), Kingwood, Texas.
 
-Live: https://charlielacour.github.io/ruocal/
+Intended URL, once GitHub Pages is turned on: https://charlielacour.github.io/ruocal/
 
-No build step. HTML, CSS, and assets at the repository root are served by GitHub Pages from the `main` branch.
+The files are on `main`. Pages is not enabled yet: the connector cannot flip that setting. In the repo, go to Settings → Pages → Build and deployment → Source, and choose **GitHub Actions** (a deploy workflow is already in `.github/workflows/pages.yml`). Alternatively, choose **Deploy from a branch**, branch `main`, folder `/` (root). After that, the workflow can be re-run from the Actions tab, or a new push will publish the site.
+
+No build step. HTML, CSS, and assets at the repository root are what get served.
 
 ## What’s on the site
 
