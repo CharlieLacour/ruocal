@@ -10,9 +10,7 @@ No build step. HTML, CSS, and assets at the repository root are what get served.
 
 ## What’s on the site
 
-- Company home, publishing, services, about, and contact
-- *The Bailiff’s High Five* by Conrad Hauser (cover, subtitle, prices, honest KDP-review status; no invented reviews or Amazon URL)
-- Live Gumroad products only: the free [30-Day Documentation Checklist](https://lacourian85.gumroad.com/l/jdrhs) and the [Case Documentation Toolkit](https://lacourian85.gumroad.com/l/okmklb)
+- Company home, services, about, and contact
 - I.F.S. handyman services and service area
 - Energy advisory, described as consulting, not as a software product
 
