@@ -1,0 +1,155 @@
+:root {
+  --paper: #f3eee4;
+  --paper-2: #e8e0d2;
+  --ink: #1c1915;
+  --ink-soft: #4a453c;
+  --rule: #cfc5b4;
+  --rust: #8c4328;
+  --rust-dark: #6d321e;
+  --moss: #3e4a3a;
+  --max: 68rem;
+  --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  --sans: "Figtree", "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--rust); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { color: var(--rust-dark); }
+
+.wrap { width: min(var(--max), calc(100% - 2.5rem)); margin-inline: auto; }
+
+.site-header {
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.1rem 0;
+  flex-wrap: wrap;
+}
+.wordmark {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.35rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+}
+.wordmark span { color: var(--rust); }
+nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.15rem; }
+nav a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+}
+nav a:hover, nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; }
+
+.hero { padding: 3.4rem 0 2.8rem; }
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--moss);
+  margin: 0 0 0.85rem;
+}
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.2; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); margin: 0 0 0.8rem; }
+h2 { font-size: 1.85rem; margin: 0 0 0.7rem; }
+h3 { font-size: 1.3rem; margin: 0 0 0.4rem; }
+.lede { font-size: 1.2rem; max-width: 40rem; color: var(--ink-soft); margin: 0 0 1.5rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.05rem;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.btn:hover { background: var(--rust); border-color: var(--rust); color: var(--paper); }
+.btn-ghost {
+  background: transparent;
+  color: var(--ink);
+}
+.btn-ghost:hover { background: var(--ink); color: var(--paper); }
+
+.band { padding: 2.6rem 0; border-top: 1px solid var(--rule); }
+.band-alt { background: var(--paper-2); }
+
+.grid-3, .grid-2 {
+  display: grid;
+  gap: 1.25rem;
+}
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-2 { grid-template-columns: 1fr 1fr; }
+@media (max-width: 800px) {
+  .grid-3, .grid-2, .book { grid-template-columns: 1fr !important; }
+}
+
+.card {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: 1.2rem 1.25rem 1.3rem;
+}
+.band-alt .card { background: var(--paper); }
+.card p:last-child { margin-bottom: 0; }
+
+.book {
+  display: grid;
+  grid-template-columns: 16rem 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.cover {
+  border: 1px solid var(--rule);
+  box-shadow: 0 12px 30px rgba(28, 25, 21, 0.12);
+}
+.meta { color: var(--ink-soft); font-size: 0.98rem; }
+.note {
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  border-left: 3px solid var(--rust);
+  padding: 0.15rem 0 0.15rem 0.9rem;
+}
+.list { margin: 0; padding: 0; list-style: none; }
+.list li { padding: 0.45rem 0; border-bottom: 1px solid var(--rule); }
+.list li:last-child { border-bottom: 0; }
+
+.contact-block p { margin: 0.35rem 0; }
+
+.site-footer {
+  border-top: 1px solid var(--rule);
+  padding: 2rem 0 2.4rem;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+.site-footer p { max-width: 46rem; }
+.legal { margin-top: 1rem; }
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.5rem 0.8rem;
+}
+.skip:focus { left: 0.5rem; top: 0.5rem; }
